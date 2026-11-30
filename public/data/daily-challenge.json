@@ -1,13 +1,14 @@
 {
-  "date": "2026-11-29",
-  "link": "https://leetcode.com/problems/process-restricted-friend-requests/",
-  "id": "2076",
-  "title": "Process Restricted Friend Requests",
-  "slug": "process-restricted-friend-requests",
-  "difficulty": "HARD",
+  "date": "2026-11-30",
+  "link": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+  "id": "1357",
+  "title": "Apply Discount Every n Orders",
+  "slug": "apply-discount-every-n-orders",
+  "difficulty": "MEDIUM",
   "topics": [
-    "Union-Find",
-    "Graph Theory"
+    "Array",
+    "Hash Table",
+    "Design"
   ],
-  "fetchedAt": 1795927849292
+  "fetchedAt": 1796016390069
 }
