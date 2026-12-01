@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796016395262,
-  "lastSyncedISO": "2026-11-30T05:26:35Z",
+  "lastSynced": 1796131293612,
+  "lastSyncedISO": "2026-12-01T13:21:33Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#1357 Apply Discount Every n Orders",
+      "dailyProblem": "#1201 Ugly Number III",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.89
+  "durationSeconds": 7.58
 }
