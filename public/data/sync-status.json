@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796131293612,
-  "lastSyncedISO": "2026-12-01T13:21:33Z",
+  "lastSynced": 1796239599528,
+  "lastSyncedISO": "2026-12-02T19:26:39Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#1201 Ugly Number III",
+      "dailyProblem": "#1202 Smallest String With Swaps",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 7.58
+  "durationSeconds": 14.25
 }
