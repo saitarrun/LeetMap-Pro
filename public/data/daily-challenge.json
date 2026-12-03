@@ -1,18 +1,16 @@
 {
-  "date": "2026-12-02",
-  "link": "https://leetcode.com/problems/smallest-string-with-swaps/",
-  "id": "1202",
-  "title": "Smallest String With Swaps",
-  "slug": "smallest-string-with-swaps",
-  "difficulty": "MEDIUM",
+  "date": "2026-12-03",
+  "link": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+  "id": "1203",
+  "title": "Sort Items by Groups Respecting Dependencies",
+  "slug": "sort-items-by-groups-respecting-dependencies",
+  "difficulty": "HARD",
   "topics": [
-    "Array",
-    "Hash Table",
-    "String",
     "Depth-First Search",
     "Breadth-First Search",
-    "Union-Find",
-    "Sorting"
+    "Graph Theory",
+    "Topological Sort",
+    "Directed Acyclic Graph"
   ],
-  "fetchedAt": 1796239590818
+  "fetchedAt": 1796338912511
 }
