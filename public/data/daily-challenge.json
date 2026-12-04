@@ -1,16 +1,13 @@
 {
-  "date": "2026-12-03",
-  "link": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
-  "id": "1203",
-  "title": "Sort Items by Groups Respecting Dependencies",
-  "slug": "sort-items-by-groups-respecting-dependencies",
-  "difficulty": "HARD",
+  "date": "2026-12-04",
+  "link": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+  "id": "3884",
+  "title": "First Matching Character From Both Ends",
+  "slug": "first-matching-character-from-both-ends",
+  "difficulty": "EASY",
   "topics": [
-    "Depth-First Search",
-    "Breadth-First Search",
-    "Graph Theory",
-    "Topological Sort",
-    "Directed Acyclic Graph"
+    "Two Pointers",
+    "String"
   ],
-  "fetchedAt": 1796338912511
+  "fetchedAt": 1796386587683
 }
