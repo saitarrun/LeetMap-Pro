@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796386593683,
-  "lastSyncedISO": "2026-12-04T12:16:33Z",
+  "lastSynced": 1796448469698,
+  "lastSyncedISO": "2026-12-05T05:27:49Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3884 First Matching Character From Both Ends",
+      "dailyProblem": "#3561 Resulting String After Adjacent Removals",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 8.93
+  "durationSeconds": 7.63
 }
