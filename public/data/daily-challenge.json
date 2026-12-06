@@ -1,14 +1,17 @@
 {
-  "date": "2026-12-05",
-  "link": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
-  "id": "3561",
-  "title": "Resulting String After Adjacent Removals",
-  "slug": "resulting-string-after-adjacent-removals",
-  "difficulty": "MEDIUM",
+  "date": "2026-12-06",
+  "link": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+  "id": "2097",
+  "title": "Valid Arrangement of Pairs",
+  "slug": "valid-arrangement-of-pairs",
+  "difficulty": "HARD",
   "topics": [
-    "String",
-    "Stack",
-    "Simulation"
+    "Array",
+    "Depth-First Search",
+    "Graph Theory",
+    "Eulerian Circuit",
+    "Eulerian Path",
+    "Semi-Eulerian Graph"
   ],
-  "fetchedAt": 1796448464586
+  "fetchedAt": 1796533413923
 }

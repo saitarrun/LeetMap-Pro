@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796448469698,
-  "lastSyncedISO": "2026-12-05T05:27:49Z",
+  "lastSynced": 1796533418540,
+  "lastSyncedISO": "2026-12-06T05:03:38Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3561 Resulting String After Adjacent Removals",
+      "dailyProblem": "#2097 Valid Arrangement of Pairs",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 7.63
+  "durationSeconds": 6.23
 }
