@@ -1,17 +1,14 @@
 {
-  "date": "2026-12-06",
-  "link": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
-  "id": "2097",
-  "title": "Valid Arrangement of Pairs",
-  "slug": "valid-arrangement-of-pairs",
-  "difficulty": "HARD",
+  "date": "2026-12-07",
+  "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "id": "2086",
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "difficulty": "MEDIUM",
   "topics": [
-    "Array",
-    "Depth-First Search",
-    "Graph Theory",
-    "Eulerian Circuit",
-    "Eulerian Path",
-    "Semi-Eulerian Graph"
+    "String",
+    "Dynamic Programming",
+    "Greedy"
   ],
-  "fetchedAt": 1796533413923
+  "fetchedAt": 1796621322700
 }

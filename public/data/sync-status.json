@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796533418540,
-  "lastSyncedISO": "2026-12-06T05:03:38Z",
+  "lastSynced": 1796621326977,
+  "lastSyncedISO": "2026-12-07T05:28:46Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 975,
+      "tagsCount": 976,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2097 Valid Arrangement of Pairs",
+      "dailyProblem": "#2086 Minimum Number of Food Buckets to Feed the Hamsters",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.23
+  "durationSeconds": 6.93
 }
