@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796621326977,
-  "lastSyncedISO": "2026-12-07T05:28:46Z",
+  "lastSynced": 1796721150157,
+  "lastSyncedISO": "2026-12-08T09:12:30Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2086 Minimum Number of Food Buckets to Feed the Hamsters",
+      "dailyProblem": "#2256 Minimum Average Difference",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.93
+  "durationSeconds": 6.47
 }

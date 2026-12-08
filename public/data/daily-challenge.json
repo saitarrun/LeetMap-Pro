@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-07",
-  "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
-  "id": "2086",
-  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-  "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+  "date": "2026-12-08",
+  "link": "https://leetcode.com/problems/minimum-average-difference/",
+  "id": "2256",
+  "title": "Minimum Average Difference",
+  "slug": "minimum-average-difference",
   "difficulty": "MEDIUM",
   "topics": [
-    "String",
-    "Dynamic Programming",
-    "Greedy"
+    "Array",
+    "Prefix Sum"
   ],
-  "fetchedAt": 1796621322700
+  "fetchedAt": 1796721146230
 }
