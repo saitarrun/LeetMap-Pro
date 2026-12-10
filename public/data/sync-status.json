@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796806150389,
-  "lastSyncedISO": "2026-12-09T08:49:10Z",
+  "lastSynced": 1796905166409,
+  "lastSyncedISO": "2026-12-10T12:19:26Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2301 Match Substring After Replacement",
+      "dailyProblem": "#2295 Replace Elements in an Array",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 5.6
+  "durationSeconds": 9.64
 }
