@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1796994001787,
-  "lastSyncedISO": "2026-12-11T13:00:01Z",
+  "lastSynced": 1797080912550,
+  "lastSyncedISO": "2026-12-12T13:08:32Z",
   "commitSha": "2b71796+e095c25+03850eb",
   "sources": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 976,
+      "tagsCount": 978,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3983 Subsequence After One Replacement",
+      "dailyProblem": "#3732 Maximum Product of Three Elements After One Replacement",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3468,
   "sqlProblemsCount": 194,
-  "durationSeconds": 5.88
+  "durationSeconds": 5.76
 }
