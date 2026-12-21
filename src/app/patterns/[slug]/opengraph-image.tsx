@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og';
-import fs from 'fs';
-import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 import { PatternDetail } from '@/types';
 
 export const alt = 'LeetMap Pro DSA Coding Pattern Guide';
@@ -41,7 +40,6 @@ export default async function Image({ params }: Props) {
   const { slug } = await params;
   const safeSlug = slug.toLowerCase().replace(/[^a-z0-9\-]/g, '');
   const resolvedSlug = SLUG_ALIASES[safeSlug] || safeSlug;
-  const filePath = path.join(process.cwd(), 'public', 'data', 'patterns', `${resolvedSlug}.json`);
 
   let patternName = safeSlug.replace(/-/g, ' ').toUpperCase();
   let tagline = 'Master curated LeetCode coding patterns with algorithmic roadmaps.';
@@ -52,9 +50,9 @@ export default async function Image({ params }: Props) {
   let hard = 0;
   let topCompanies: string[] = ['Google', 'Meta', 'Amazon', 'Microsoft'];
 
-  if (fs.existsSync(filePath)) {
+  const pattern = await readPublicJson<PatternDetail>(`data/patterns/${resolvedSlug}.json`);
+  if (pattern) {
     try {
-      const pattern: PatternDetail = JSON.parse(fs.readFileSync(filePath, 'utf8'));
       patternName = pattern.name;
       tagline = pattern.tagline || tagline;
       category = pattern.category || category;

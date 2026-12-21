@@ -1,0 +1,9 @@
+# Cloudflare Workers Static Assets headers (ignored by Vercel).
+# Dataset JSON only changes on deploy; cache it at the edge/browser
+# instead of re-pulling multi-MB files from origin on every visit.
+/data/*
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400
+
+# Next.js build assets are content-hashed and immutable.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

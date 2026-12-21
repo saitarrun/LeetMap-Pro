@@ -43,3 +43,10 @@ next-env.d.ts
 # user storage data
 /data/user-progress/
 .seo-cache/
+
+# cloudflare / opennext
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example

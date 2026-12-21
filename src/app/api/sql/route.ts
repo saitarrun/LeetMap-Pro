@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 import { SqlCatalog } from '@/types';
 
 export async function GET(request: Request) {
@@ -10,13 +9,10 @@ export async function GET(request: Request) {
     const query = (searchParams.get('q') || '').toLowerCase().trim().slice(0, 100);
     const difficulty = (searchParams.get('difficulty') || '').toUpperCase().trim();
 
-    const filePath = path.join(process.cwd(), 'public', 'data', 'sql-problems.json');
-    if (!fs.existsSync(filePath)) {
+    const catalog = await readPublicJson<SqlCatalog>('data/sql-problems.json');
+    if (!catalog) {
       return NextResponse.json({ error: 'SQL catalog not found' }, { status: 404 });
     }
-
-    const raw = fs.readFileSync(filePath, 'utf8');
-    const catalog = JSON.parse(raw) as SqlCatalog;
     let problems = catalog.problems;
 
     if (company) {
@@ -46,7 +42,7 @@ export async function GET(request: Request) {
         lastUpdated: catalog.lastUpdated,
         problems,
       },
-      { headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' } }
+      { headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400' } }
     );
   } catch (error) {
     console.error('Failed to retrieve SQL problems:', error);

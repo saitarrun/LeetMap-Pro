@@ -12,13 +12,18 @@
     "start": "next start",
     "lint": "eslint",
     "security:audit": "npm audit --audit-level=high",
-    "sync": "python3 scripts/sync-data.py"
+    "sync": "python3 scripts/sync-data.py",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.9.2",
+    "@opennextjs/cloudflare": "^1.21.2",
     "@vercel/blob": "^2.8.0",
     "lucide-react": "^1.44.0",
-    "next": "16.3.4",
+    "next": "^16.5.3",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "sonner": "^2.0.8"
@@ -29,8 +34,9 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "16.3.4",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.176.2"
   }
 }

@@ -1,4 +1,11 @@
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
+
+// Local `next dev` only: exposes Cloudflare bindings (R2/DO) during
+// development. Guarded so Vercel/production builds are unaffected.
+if (process.env.NODE_ENV === "development") {
+  initOpenNextCloudflareForDev();
+}
 
 const nextConfig: NextConfig = {
   env: {
@@ -35,6 +42,14 @@ const nextConfig: NextConfig = {
           { key: "Strict-Transport-Security", value: "max-age=31536000; includeSubDomains" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "X-Frame-Options", value: "DENY" },
+        ],
+      },
+      {
+        // Dataset JSON only changes on deploy (daily sync commit), so let
+        // browsers/CDNs cache it hard instead of re-pulling MBs from origin.
+        source: "/data/:path*",
+        headers: [
+          { key: "Cache-Control", value: "public, max-age=3600, s-maxage=86400, stale-while-revalidate=86400" },
         ],
       },
       {

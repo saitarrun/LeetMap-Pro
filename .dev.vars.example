@@ -1,0 +1,25 @@
+# Copy to .dev.vars for local `npm run preview` (wrangler dev).
+# Names only — never commit real values. In production these are set as
+# Cloudflare Worker secrets (`npx wrangler secret put <NAME>`) or vars.
+# NEXT_PUBLIC_* values are inlined at build time, so they must also be
+# present in the environment that runs `opennextjs-cloudflare build`.
+
+# Clerk (auth). Publishable key is public; secret key is not.
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+CLERK_SECRET_KEY=
+CLERK_WEBHOOK_SECRET=
+# Legacy fallback name read by src/app/api/webhooks/clerk/route.ts
+WEBHOOK_SECRET=
+
+# Vercel Blob (user progress storage). Works from any host via its HTTP API;
+# longer-term this can move to R2, but it is not required for the migration.
+BLOB_READ_WRITE_TOKEN=
+
+# Cron / sync endpoints
+CRON_SECRET=
+SYNC_ADMIN_USER_IDS=
+SYNC_RUNNER_URL=
+SYNC_RUNNER_TOKEN=
+
+# Ads
+NEXT_PUBLIC_ADSENSE_SLOT=

@@ -1,14 +1,12 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 
 export async function GET() {
   try {
-    const statusPath = path.join(process.cwd(), 'public', 'data', 'sync-status.json');
-    if (fs.existsSync(statusPath)) {
-      const data = JSON.parse(fs.readFileSync(statusPath, 'utf8'));
+    const data = await readPublicJson('data/sync-status.json');
+    if (data) {
       return NextResponse.json(data, {
-        headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' },
+        headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400' },
       });
     }
     return NextResponse.json(

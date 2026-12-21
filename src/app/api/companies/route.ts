@@ -1,6 +1,5 @@
 import { NextResponse } from 'next/server';
-import fs from 'fs';
-import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 import { CompanySummary } from '@/types';
 
 export async function GET(request: Request) {
@@ -10,13 +9,12 @@ export async function GET(request: Request) {
     const requestedLimit = Number.parseInt(searchParams.get('limit') || '0', 10);
     const limit = Number.isFinite(requestedLimit) ? Math.min(Math.max(requestedLimit, 0), 1000) : 0;
 
-    const filePath = path.join(process.cwd(), 'public', 'data', 'companies.json');
-    if (!fs.existsSync(filePath)) {
+    const data = await readPublicJson<CompanySummary[]>('data/companies.json');
+    if (!data) {
       return NextResponse.json({ error: 'Companies data not found' }, { status: 404 });
     }
 
-    const raw = fs.readFileSync(filePath, 'utf8');
-    let companies = JSON.parse(raw) as CompanySummary[];
+    let companies = data;
 
     if (query) {
       companies = companies.filter((c) =>
@@ -31,7 +29,7 @@ export async function GET(request: Request) {
     }
 
     return NextResponse.json(companies, {
-      headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=3600' },
+      headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400' },
     });
   } catch (error) {
     console.error('Failed to retrieve companies:', error);

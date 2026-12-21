@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import fs from 'fs';
 import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 
 export type SearchResult = {
   type: 'company' | 'problem' | 'pattern' | 'sql';
@@ -17,16 +18,21 @@ export type SearchResult = {
   topCompanySlugs?: string[];
 };
 
-let cachedResults: SearchResult[] | null = null;
+let cachedResults: Promise<SearchResult[]> | null = null;
 
-function buildIndex(): SearchResult[] {
+async function buildIndex(): Promise<SearchResult[]> {
   if (cachedResults) return cachedResults;
+  cachedResults = buildIndexUncached();
+  return cachedResults;
+}
+
+async function buildIndexUncached(): Promise<SearchResult[]> {
 
   const dataPath = path.join(process.cwd(), 'public', 'data');
   const results: SearchResult[] = [];
 
   try {
-    const companies = JSON.parse(fs.readFileSync(path.join(dataPath, 'companies.json'), 'utf8')) as Array<{ name: string; slug: string; total: number }>;
+    const companies = (await readPublicJson<Array<{ name: string; slug: string; total: number }>>('data/companies.json')) ?? [];
     for (const company of companies) {
       results.push({
         type: 'company',
@@ -41,7 +47,7 @@ function buildIndex(): SearchResult[] {
   } catch {}
 
   try {
-    const patterns = JSON.parse(fs.readFileSync(path.join(dataPath, 'patterns.json'), 'utf8')) as Array<{ name: string; slug: string; total: number; category: string }>;
+    const patterns = (await readPublicJson<Array<{ name: string; slug: string; total: number; category: string }>>('data/patterns.json')) ?? [];
     for (const pattern of patterns) {
       results.push({
         type: 'pattern',
@@ -55,9 +61,9 @@ function buildIndex(): SearchResult[] {
   } catch {}
 
   try {
-    const sql = JSON.parse(fs.readFileSync(path.join(dataPath, 'sql-problems.json'), 'utf8')) as {
+    const sql = (await readPublicJson<{
       problems: Array<{ id: string; title: string; slug: string; difficulty: string; companiesCount: number; topics?: string[]; companies?: Array<{ name: string }> }>;
-    };
+    }>('data/sql-problems.json')) ?? { problems: [] };
     for (const problem of sql.problems) {
       results.push({
         type: 'sql',
@@ -76,10 +82,10 @@ function buildIndex(): SearchResult[] {
   } catch {}
 
   // Load pre-compiled DSA problems index if available
-  const dsaIndexPath = path.join(dataPath, 'dsa-problems-index.json');
-  if (fs.existsSync(dsaIndexPath)) {
+  const dsaIndex = await readPublicJson<Array<Record<string, unknown>>>('data/dsa-problems-index.json');
+  if (dsaIndex) {
     try {
-      const dsaProblems = JSON.parse(fs.readFileSync(dsaIndexPath, 'utf8')) as Array<{
+      const dsaProblems = dsaIndex as unknown as Array<{
         id: string;
         title: string;
         slug: string;
@@ -154,8 +160,7 @@ function buildIndex(): SearchResult[] {
     results.push(...uniqueProblems.values());
   }
 
-  cachedResults = results;
-  return cachedResults;
+  return results;
 }
 
 export async function GET(request: Request) {
@@ -169,7 +174,7 @@ export async function GET(request: Request) {
   const cleanNum = query.replace(/^#/, '');
   const isNumeric = /^\d+$/.test(cleanNum);
 
-  const allItems = buildIndex();
+  const allItems = await buildIndex();
   let filtered = allItems;
   if (typeFilter) {
     filtered = filtered.filter((r) => r.type === typeFilter);
@@ -199,7 +204,7 @@ export async function GET(request: Request) {
 
   return NextResponse.json(
     { results: matches.slice(0, 50) },
-    { headers: { 'Cache-Control': 'public, max-age=300, stale-while-revalidate=3600' } }
+    { headers: { 'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400' } }
   );
 }
 

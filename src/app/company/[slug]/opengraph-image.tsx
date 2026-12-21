@@ -1,6 +1,5 @@
 import { ImageResponse } from 'next/og';
-import fs from 'fs';
-import path from 'path';
+import { readPublicJson } from '@/utils/public-data';
 import { CompanyDetail } from '@/types';
 
 export const alt = 'LeetMap Pro Company LeetCode Questions';
@@ -17,7 +16,6 @@ interface Props {
 export default async function Image({ params }: Props) {
   const { slug } = await params;
   const safeSlug = slug.toLowerCase().replace(/[^a-z0-9\-]/g, '');
-  const filePath = path.join(process.cwd(), 'public', 'data', 'companies', `${safeSlug}.json`);
 
   let companyName = safeSlug.toUpperCase();
   let total = 0;
@@ -27,9 +25,9 @@ export default async function Image({ params }: Props) {
   let sqlTotal = 0;
   let topTopics: string[] = ['Array', 'Dynamic Programming', 'Trees', 'Graphs'];
 
-  if (fs.existsSync(filePath)) {
+  const company = await readPublicJson<CompanyDetail>(`data/companies/${safeSlug}.json`);
+  if (company) {
     try {
-      const company: CompanyDetail = JSON.parse(fs.readFileSync(filePath, 'utf8'));
       companyName = company.name;
       total = company.total || 0;
       easy = company.easy || 0;

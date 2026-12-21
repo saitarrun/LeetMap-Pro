@@ -1,0 +1,30 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare Workers deployment (OpenNext), card-free variant.
+  // Prerendered pages serve from static assets: no R2 bucket, no Durable
+  // Object queue, no payment method needed. Vercel remains the fallback
+  // host; this file is ignored by Vercel.
+  "name": "leetmap-pro",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "leetmap-pro"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+  // No "images" binding on purpose: without env.IMAGES, OpenNext serves the
+  // original image, which is fine for the small remote favicons this app uses
+  // and avoids needing a paid Cloudflare Images plan.
+  // Custom domains (www.leetmap-pro.com / leetmap-pro.com) are attached in the
+  // Cloudflare dashboard at cutover time, not here, so a preview deploy can
+  // never steal production traffic.
+}
