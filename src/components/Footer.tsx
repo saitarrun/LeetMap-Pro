@@ -1,11 +1,43 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { LeetMapLogo } from './LeetMapLogo';
 
 export const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
+  const [sqlCompaniesCount, setSqlCompaniesCount] = useState<number>(0);
+
+  useEffect(() => {
+      const controller = new AbortController();
+  
+      const loadSqlCompanies = () => {
+        fetch('/api/companies', { signal: controller.signal })
+          .then((response) => {
+            if (!response.ok) return;
+            return response.json();
+          })
+          .then((data) => {
+            if (Array.isArray(data)) {
+              setSqlCompaniesCount(data.filter(com => com.sqlTotal > 0).length);
+            }
+          });
+      };
+
+      const idleId = typeof window !== 'undefined' && 'requestIdleCallback' in window
+      ? (window as unknown as { requestIdleCallback: (cb: () => void, opts?: { timeout: number }) => number }).requestIdleCallback(loadSqlCompanies, { timeout: 1500 })
+      : setTimeout(loadSqlCompanies, 800);
+
+      return () => {
+        controller.abort();
+
+        if (typeof window !== 'undefined' && 'cancelIdleCallback' in window && typeof idleId === 'number') {
+          (window as unknown as { cancelIdleCallback: (id: number) => void }).cancelIdleCallback(idleId);
+        } else {
+          clearTimeout(idleId);
+        }
+      };
+    }, []);
 
   return (
     <footer className="w-full border-t border-[var(--border)] bg-[var(--bg-subtle)]/40 backdrop-blur-sm transition-colors">
@@ -52,7 +84,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/sql" className="hover:text-[var(--text-main)] transition-colors">
-                  73 SQL Companies
+                All {sqlCompaniesCount > 0 && sqlCompaniesCount || '' } SQL Companies
                 </Link>
               </li>
               <li>
@@ -223,7 +255,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/sql" className="hover:text-[var(--text-main)] transition-colors">
-                  All 73 SQL Companies
+                  All {sqlCompaniesCount > 0 && sqlCompaniesCount || '' } SQL Companies
                 </Link>
               </li>
               <li>
