@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797915547144,
-  "lastSyncedISO": "2026-12-22T04:59:07Z",
+  "lastSynced": 1797999250853,
+  "lastSyncedISO": "2026-12-23T04:14:10Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#3545 Minimum Deletions for At Most K Distinct Characters",
+      "dailyProblem": "#2262 Total Appeal of A String",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.22
+  "durationSeconds": 8.26
 }

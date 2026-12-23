@@ -1,16 +1,14 @@
 {
-  "date": "2026-12-22",
-  "link": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
-  "id": "3545",
-  "title": "Minimum Deletions for At Most K Distinct Characters",
-  "slug": "minimum-deletions-for-at-most-k-distinct-characters",
-  "difficulty": "EASY",
+  "date": "2026-12-23",
+  "link": "https://leetcode.com/problems/total-appeal-of-a-string/",
+  "id": "2262",
+  "title": "Total Appeal of A String",
+  "slug": "total-appeal-of-a-string",
+  "difficulty": "HARD",
   "topics": [
     "Hash Table",
     "String",
-    "Greedy",
-    "Sorting",
-    "Counting"
+    "Dynamic Programming"
   ],
-  "fetchedAt": 1797915542575
+  "fetchedAt": 1797999245280
 }
