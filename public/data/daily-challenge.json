@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-23",
-  "link": "https://leetcode.com/problems/total-appeal-of-a-string/",
-  "id": "2262",
-  "title": "Total Appeal of A String",
-  "slug": "total-appeal-of-a-string",
-  "difficulty": "HARD",
+  "date": "2026-12-24",
+  "link": "https://leetcode.com/problems/bulb-switcher/",
+  "id": "319",
+  "title": "Bulb Switcher",
+  "slug": "bulb-switcher",
+  "difficulty": "MEDIUM",
   "topics": [
-    "Hash Table",
-    "String",
-    "Dynamic Programming"
+    "Math",
+    "Brainteaser"
   ],
-  "fetchedAt": 1797999245280
+  "fetchedAt": 1798086026900
 }

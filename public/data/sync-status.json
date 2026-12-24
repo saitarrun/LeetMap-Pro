@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797999250853,
-  "lastSyncedISO": "2026-12-23T04:14:10Z",
+  "lastSynced": 1798086031988,
+  "lastSyncedISO": "2026-12-24T04:20:31Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2262 Total Appeal of A String",
+      "dailyProblem": "#319 Bulb Switcher",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 8.26
+  "durationSeconds": 7.96
 }
