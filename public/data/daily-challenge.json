@@ -1,13 +1,15 @@
 {
-  "date": "2026-12-24",
-  "link": "https://leetcode.com/problems/bulb-switcher/",
-  "id": "319",
-  "title": "Bulb Switcher",
-  "slug": "bulb-switcher",
+  "date": "2026-12-25",
+  "link": "https://leetcode.com/problems/bulb-switcher-ii/",
+  "id": "672",
+  "title": "Bulb Switcher II",
+  "slug": "bulb-switcher-ii",
   "difficulty": "MEDIUM",
   "topics": [
     "Math",
-    "Brainteaser"
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
   ],
-  "fetchedAt": 1798086026900
+  "fetchedAt": 1798171203905
 }

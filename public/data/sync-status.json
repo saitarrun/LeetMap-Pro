@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1798086031988,
-  "lastSyncedISO": "2026-12-24T04:20:31Z",
+  "lastSynced": 1798171208737,
+  "lastSyncedISO": "2026-12-25T04:00:08Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 975,
+      "tagsCount": 976,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#319 Bulb Switcher",
+      "dailyProblem": "#672 Bulb Switcher II",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 7.96
+  "durationSeconds": 11.42
 }
