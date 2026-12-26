@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/sql" className="hover:text-[var(--text-main)] transition-colors">
-                  73 SQL Companies
+                  73+ SQL Companies
                 </Link>
               </li>
               <li>
@@ -223,7 +223,7 @@ export const Footer: React.FC = () => {
               </li>
               <li>
                 <Link href="/sql" className="hover:text-[var(--text-main)] transition-colors">
-                  All 73 SQL Companies
+                  73+ SQL Companies
                 </Link>
               </li>
               <li>
