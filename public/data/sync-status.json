@@ -1,35 +1,35 @@
 {
   "status": "success",
-  "lastSynced": 1798171208737,
-  "lastSyncedISO": "2026-12-25T04:00:08Z",
-  "commitSha": "fd80a9a+e095c25+03850eb",
+  "lastSynced": 1798257527497,
+  "lastSyncedISO": "2026-12-26T03:58:47Z",
+  "commitSha": "latest+latest+latest",
   "sources": [
     {
       "name": "liquidslr/leetcode-company-wise-problems",
-      "commit": "fd80a9a2",
+      "commit": "latest",
       "companies": 470,
       "description": "Primary high-frequency company problem archives"
     },
     {
       "name": "snehasishroy/leetcode-companywise-interview-questions",
-      "commit": "e095c259",
+      "commit": "latest",
       "companies": 659,
       "description": "Multi-window interview questions dataset"
     },
     {
       "name": "samiullah88/leetcode-company-wise-problems",
-      "commit": "03850eb5",
+      "commit": "latest",
       "companies": 470,
       "description": "Curated company problems mirror"
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 976,
+      "tagsCount": 977,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#672 Bulb Switcher II",
+      "dailyProblem": "#3842 Toggle Light Bulbs",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 11.42
+  "durationSeconds": 6.35
 }
