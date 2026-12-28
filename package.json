@@ -11,6 +11,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "node --test \"tests/*.test.mjs\"",
     "validate:data": "node scripts/validate-data.mjs",
     "security:audit": "npm audit --audit-level=high",
     "sync": "python3 scripts/sync-data.py"
