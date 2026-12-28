@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-21",
-  "link": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
-  "id": "2060",
-  "title": "Check if an Original String Exists Given Two Encoded Strings",
-  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
-  "difficulty": "HARD",
+  "date": "2026-12-28",
+  "link": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+  "id": "3964",
+  "title": "Minimum Lights to Illuminate a Road",
+  "slug": "minimum-lights-to-illuminate-a-road",
+  "difficulty": "MEDIUM",
   "topics": [
-    "String",
-    "Dynamic Programming"
+    "Array",
+    "Prefix Sum"
   ],
-  "fetchedAt": 1797823309410
+  "fetchedAt": 1798430599397
 }

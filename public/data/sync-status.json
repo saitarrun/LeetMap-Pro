@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "lastSynced": 1797823313811,
-  "lastSyncedISO": "2026-12-21T03:21:53Z",
+  "lastSynced": 1798430604131,
+  "lastSyncedISO": "2026-12-28T04:03:24Z",
   "commitSha": "fd80a9a+e095c25+03850eb",
   "sources": [
     {
@@ -24,12 +24,12 @@
     },
     {
       "name": "LeetCode Official GraphQL (Company Tags)",
-      "tagsCount": 974,
+      "tagsCount": 977,
       "description": "Live company tags & frequency metadata from LeetCode"
     },
     {
       "name": "LeetCode Live Daily Challenge",
-      "dailyProblem": "#2060 Check if an Original String Exists Given Two Encoded Strings",
+      "dailyProblem": "#3964 Minimum Lights to Illuminate a Road",
       "description": "Active 24-hour questionOfToday daily challenge"
     },
     {
@@ -41,5 +41,5 @@
   "companiesCount": 685,
   "uniqueProblemsCount": 3491,
   "sqlProblemsCount": 194,
-  "durationSeconds": 6.99
+  "durationSeconds": 6.45
 }
