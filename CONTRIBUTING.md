@@ -25,8 +25,13 @@ Before opening a PR:
 
 ```bash
 npm run lint
+npm run validate:data
 npm run build
 ```
+
+## Claiming an issue
+
+Comment on the issue to claim it before starting, so work isn't duplicated. Start with the [roadmap](https://github.com/saitarrun/LeetMap-Pro/issues/34) or issues labeled `good first issue`. If you get stuck, comment on the issue — questions are welcome. If you can't finish, say so on the issue so someone else can pick it up.
 
 ## Pull requests
 
