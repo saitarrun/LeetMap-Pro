@@ -177,7 +177,7 @@ export default async function SqlCompanyPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, faqJsonLd]) }}
       />
       <Header syncStatus={syncStatus} />
-      <main className="flex-1 pb-16">
+      <div className="flex-1 pb-16">
         <SqlCompanyDetailView company={sqlFilteredCompany} allSqlCompanies={allSqlCompanies} />
         <section className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 pt-10 border-t border-[var(--border)]" aria-labelledby="sql-faq-title">
           <h2 id="sql-faq-title" className="text-xl font-bold tracking-tight text-[var(--text-main)]">
@@ -192,7 +192,7 @@ export default async function SqlCompanyPage({ params }: PageProps) {
             ))}
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

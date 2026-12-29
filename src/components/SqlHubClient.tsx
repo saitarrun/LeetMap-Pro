@@ -176,7 +176,7 @@ export const SqlHubClient: React.FC<SqlHubClientProps> = ({
     <div className="min-h-screen flex flex-col">
       <Header syncStatus={syncStatus} />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
+      <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
 
         {/* Minimal Hero */}
         <section className="text-center max-w-2xl mx-auto space-y-3 pt-2">
@@ -730,7 +730,7 @@ export const SqlHubClient: React.FC<SqlHubClientProps> = ({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 };

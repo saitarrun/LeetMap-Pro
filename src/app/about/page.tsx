@@ -103,7 +103,7 @@ export default function AboutPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify([aboutJsonLd, datasetJsonLd]) }}
       />
       <Header />
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 py-10 sm:py-14 space-y-10">
         <section className="space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
             <ShieldCheck className="h-3.5 w-3.5" />
@@ -193,7 +193,7 @@ export default function AboutPage() {
             </Link>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

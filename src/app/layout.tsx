@@ -198,10 +198,13 @@ export default async function RootLayout({
           }}
         >
           <AuthProvider>
+            <a href="#main-content" className="skip-link">
+              Skip to content
+            </a>
             <div className="flex min-h-screen flex-col">
-              <div className="flex-1">
+              <main id="main-content" tabIndex={-1} className="flex-1">
                 {children}
-              </div>
+              </main>
               <BottomAdBanner />
               <Footer />
             </div>

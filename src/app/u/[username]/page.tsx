@@ -84,9 +84,9 @@ export default async function PublicProfilePage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(profileJsonLd) }}
       />
       <Header />
-      <main className="flex-1 pb-16">
+      <div className="flex-1 pb-16">
         <PublicProfileView initialData={profileData} />
-      </main>
+      </div>
     </div>
   );
 }

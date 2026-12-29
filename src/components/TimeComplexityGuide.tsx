@@ -436,7 +436,7 @@ export function TimeComplexityGuide() {
     <div className="min-h-screen flex flex-col">
       <Header />
 
-      <main className="guide-reading flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8 w-full space-y-6">
+      <div className="guide-reading flex-1 max-w-4xl mx-auto px-4 sm:px-6 py-6 sm:py-8 w-full space-y-6">
 
         {/* Breadcrumb */}
         <nav className="flex items-center gap-2 text-xs text-[var(--text-muted)] font-normal flex-wrap">
@@ -1222,7 +1222,7 @@ while q:
           </Callout>
         </SectionCard>
 
-      </main>
+      </div>
     </div>
   );
 }

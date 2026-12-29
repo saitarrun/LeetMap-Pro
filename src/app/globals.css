@@ -144,9 +144,32 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-:where(button, a, input, select, textarea):focus-visible {
+:where(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+}
+
+/* Skip link: hidden until keyboard focus, then pinned above the header. */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--accent);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 150ms var(--ease-out);
+}
+.skip-link:focus-visible {
+  top: 1rem;
+}
+
+/* The skip target itself needs no ring; focus has arrived. */
+#main-content:focus {
+  outline: none;
 }
 
 :where(input, select, textarea)::selection {

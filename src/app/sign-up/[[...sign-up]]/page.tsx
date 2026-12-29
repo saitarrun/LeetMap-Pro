@@ -18,7 +18,7 @@ export default function SignUpPage() {
     <div className="min-h-screen bg-[var(--bg-page)] text-[var(--text-main)] flex flex-col">
       <Header />
 
-      <main className="flex-1 flex flex-col items-center justify-center px-4 py-8 sm:py-12">
+      <div className="flex-1 flex flex-col items-center justify-center px-4 py-8 sm:py-12">
         <div className="w-full max-w-[440px] space-y-5">
           {/* Top back & security indicator */}
           <div className="flex items-center justify-between px-1 text-xs text-[var(--text-muted)]">
@@ -86,7 +86,7 @@ export default function SignUpPage() {
             </ClerkLoaded>
           </div>
         </div>
-      </main>
+      </div>
     </div>
   );
 }

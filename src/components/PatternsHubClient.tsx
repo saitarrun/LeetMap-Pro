@@ -181,7 +181,7 @@ export const PatternsHubClient: React.FC<PatternsHubClientProps> = ({
     <div className="min-h-screen flex flex-col">
       <Header syncStatus={syncStatus} />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
+      <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
 
         {/* Hero Section */}
         {/* Minimal Hero */}
@@ -451,7 +451,7 @@ export const PatternsHubClient: React.FC<PatternsHubClientProps> = ({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 };
