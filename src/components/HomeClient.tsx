@@ -371,7 +371,7 @@ export const HomeClient: React.FC<HomeClientProps> = ({
     <div className="min-h-screen flex flex-col">
       <Header syncStatus={syncStatus} />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
+      <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-10 w-full space-y-8">
         {/* Minimal Hero */}
         <section className="text-center max-w-2xl mx-auto space-y-3 pt-2">
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-[var(--text-main)]">
@@ -1105,7 +1105,7 @@ export const HomeClient: React.FC<HomeClientProps> = ({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 };

@@ -320,7 +320,7 @@ export default async function CompanyPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, collectionPageJsonLd, faqJsonLd, itemListJsonLd]) }}
       />
       <Header syncStatus={syncStatus} />
-      <main className="flex-1 pb-16">
+      <div className="flex-1 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-2">
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-[var(--text-muted)]">
             <Link href="/" className="hover:text-[var(--text-main)] transition-colors">Home</Link>
@@ -492,7 +492,7 @@ export default async function CompanyPage({ params }: PageProps) {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

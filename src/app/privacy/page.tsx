@@ -74,7 +74,7 @@ export default function PrivacyPage() {
       />
       <Header syncStatus={syncStatus} />
 
-      <main className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div className="flex-1 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
         <div className="space-y-4 mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
             <ShieldCheck className="w-3.5 h-3.5" />
@@ -260,7 +260,7 @@ export default function PrivacyPage() {
             </p>
           </section>
         </div>
-      </main>
+      </div>
     </div>
   );
 }

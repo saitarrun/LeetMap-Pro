@@ -216,7 +216,7 @@ export default async function PatternDetailPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbJsonLd, articleJsonLd, faqJsonLd]) }}
       />
       <Header syncStatus={syncStatus} />
-      <main className="flex-1 pb-16">
+      <div className="flex-1 pb-16">
         <PatternDetailView pattern={initialPattern} allPatterns={allPatterns} />
         <section className="max-w-5xl mx-auto px-4 sm:px-6 mt-12 pt-10 border-t border-[var(--border)]" aria-labelledby="pattern-faq-title">
           <h2 id="pattern-faq-title" className="text-xl font-bold tracking-tight text-[var(--text-main)]">
@@ -231,7 +231,7 @@ export default async function PatternDetailPage({ params }: PageProps) {
             ))}
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

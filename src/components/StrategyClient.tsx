@@ -25,7 +25,7 @@ export const StrategyClient: React.FC<StrategyClientProps> = ({
     <div className="min-h-screen flex flex-col">
       <Header syncStatus={syncStatus} />
 
-      <main className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
+      <div className="flex-1 max-w-7xl mx-auto px-4 sm:px-6 py-8 w-full space-y-8">
         {/* Minimalist Hero */}
         <section className="text-center max-w-2xl mx-auto space-y-3 pt-2">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20 mb-1">
@@ -181,7 +181,7 @@ export const StrategyClient: React.FC<StrategyClientProps> = ({
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </div>
   );
 };
